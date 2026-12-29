@@ -1,0 +1,14 @@
+bundle:
+  name: DABtest_Notebook_bundle_1
+ 
+workspace:
+  profile: AWS
+ 
+sync:
+  include:
+    - notebooks/DABtest_Notebook_1.py
+ 
+targets:
+  dev:
+    default: true
+    mode: development

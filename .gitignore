@@ -1,0 +1,7 @@
+.databricks/
+.venv/
+ucx-env/
+__pycache__/
+*.pyc
+.env
+*.tfvars
